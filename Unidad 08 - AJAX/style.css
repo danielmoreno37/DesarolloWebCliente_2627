@@ -1,0 +1,120 @@
+/* Reseteo y configuración base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #2d3748;
+    line-height: 1.6;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #1a202c;
+    margin-bottom: 2.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid #3182ce;
+    letter-spacing: -0.5px;
+}
+
+/* Subtítulos de sección (Ejercicios Sencillos / Prácticos) */
+h3 {
+    font-size: 1.35rem;
+    color: #2b6cb0;
+    margin: 2.2rem 0 1.2rem;
+    padding-left: 0.75rem;
+    border-left: 4px solid #3182ce;
+}
+
+/* Rejilla adaptable de tarjetas */
+ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Cada ejercicio como tarjeta individual */
+li {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+li:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.09);
+    border-color: #bee3f8;
+}
+
+/* Texto del enunciado */
+li p {
+    font-size: 0.95rem;
+    color: #4a5568;
+    margin-bottom: 1.4rem;
+}
+
+/* Etiqueta destacada del ejercicio (Ej1:, Práctica 1...) */
+li p b {
+    color: #1a202c;
+    font-size: 1.05rem;
+}
+
+/* Enlaces externos dentro del enunciado (Reqres, RandomUser, etc.) */
+li p a {
+    color: #3182ce;
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px dashed #3182ce;
+    transition: color 0.2s ease;
+}
+
+li p a:hover {
+    color: #2c5282;
+    border-bottom-style: solid;
+}
+
+/* Botón de acceso directo al ejercicio (hijo directo de li) */
+li > a {
+    display: block;
+    text-align: center;
+    background-color: #3182ce;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+li > a:hover {
+    background-color: #2b6cb0;
+}
+
+li > a:active {
+    transform: scale(0.98);
+}
+
+/* Color distintivo para los botones de las Prácticas (segundo ul) */
+ul:last-of-type li > a {
+    background-color: #2f855a;
+}
+
+ul:last-of-type li > a:hover {
+    background-color: #276749;
+}
