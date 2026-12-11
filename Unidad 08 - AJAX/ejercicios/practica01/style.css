@@ -1,0 +1,73 @@
+/* Reseteo básico y fondo centrado en toda la pantalla */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #2d3748;
+}
+
+/* Tarjeta principal del usuario */
+#usuario {
+    background-color: #ffffff;
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    width: 100%;
+    max-width: 360px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#usuario:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Foto de perfil circular */
+#usuario img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ebf4ff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1.2rem;
+}
+
+/* Primer párrafo: Nombre y apellido destacados */
+#usuario p:first-of-type {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 0.6rem;
+    text-transform: capitalize;
+}
+
+/* Resto de párrafos (Email, dirección, ciudad/estado) */
+#usuario p {
+    font-size: 0.95rem;
+    color: #4a5568;
+    line-height: 1.6;
+}
+
+/* Estilo para el enlace del correo electrónico */
+#usuario a {
+    color: #3182ce;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+#usuario a:hover {
+    color: #2b6cb0;
+    text-decoration: underline;
+}
